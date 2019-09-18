@@ -1,5 +1,4 @@
-Welcome to the greasemonkey wiki!
-ajout de boutons sur le chargement des tickets redmine lors de l'ajout de note.
+Ajout de boutons sur le chargement des tickets redmine lors de l'ajout de note.
 
 @TODO -> orange
 
